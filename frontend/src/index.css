@@ -1,0 +1,17 @@
+body {
+  font-family: Arial;
+  background: #f4f6f8;
+}
+
+.app {
+  max-width: 500px;
+  margin: 40px auto;
+}
+
+.todo {
+  background: white;
+  padding: 10px;
+  margin: 10px 0;
+  display: flex;
+  gap: 10px;
+}
